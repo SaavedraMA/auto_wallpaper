@@ -4,9 +4,9 @@
 
 $Global:WallpaperFolder = "C:\Wallpapers"
 
-$Global:Wallpaper = Join-Path $Global:WallpaperFolder "wallpaper.jpg"
+$Global:Wallpaper = Join-Path $Global:WallpaperFolder "wallpaper.jpeg"
 
-$Global:LockScreen = Join-Path $Global:WallpaperFolder "lockscreen.jpg"
+$Global:LockScreen = Join-Path $Global:WallpaperFolder "lockscreen.jpeg"
 
 
 function Initialize-WallpaperFolder
@@ -25,6 +25,7 @@ function Initialize-WallpaperFolder
     {
         Write-Info "Wallpaper folder already exists."
     }
+
 }
 
 
@@ -36,12 +37,12 @@ function Copy-WallpaperFiles
     $Images = Join-Path $PSScriptRoot "..\Images"
 
     Copy-Item `
-        "$Images\wallpaper.jpg" `
+        "$Images\wallpaper.jpeg" `
         $Global:Wallpaper `
         -Force
 
     Copy-Item `
-        "$Images\lockscreen.jpg" `
+        "$Images\lockscreen.jpeg" `
         $Global:LockScreen `
         -Force
 
